@@ -19,6 +19,7 @@ function InvoiceForm({ invoice, setInvoice, onGenerate, onReport }) {
       [field]: false,
     }));
   };
+  
 
   const updateItem = (index, field, value) => {
     setInvoice((prev) => {
